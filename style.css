@@ -1,0 +1,27 @@
+body {
+  color: aliceblue;
+  min-height: 100vh;
+  color: #333;
+}
+.card { border-radius: 15px; }
+.progress { height: 20px; border-radius: 10px; }
+#conteudoFase img, video, iframe {
+  max-width: 100%;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+#modalLogin .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+#telaIntroducao {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  min-height: 100vh;
+}
+#telaIntroducao .card {
+  border-radius: 20px;
+}
+#telaIntroducao ul.list-group-item {
+  font-size: 1.1rem;
+}

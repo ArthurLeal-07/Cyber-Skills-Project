@@ -1,0 +1,263 @@
+[
+  {
+    "pergunta": "Como diretor de segurança da informação de uma instituição financeira, você enfrenta um aumento preocupante nos ataques cibernéticos direcionados à empresa. Diante da situação crítica apresentada, qual das seguintes medidas de segurança é a mais apropriada a ser implementada?",
+    "respostas": [
+      "Realizar uma auditoria de segurança rápida, não incluindo varreduras de vulnerabilidades e testes de penetração, para identificar e corrigir possíveis falhas nos sistemas e redes de maneira rápida.",
+      "Criar uma política de controle de acesso detalhada e rigorosa, estabelecendo restrições claras e permissões de acesso específicas para proteger informações confidenciais e regulamentar o acesso dos funcionários.",
+      "Modificar a criptografia para algo menos complexo, implementando algoritmos de criptografia que sejam processados mais rapidamente para proteger informações confidenciais apenas quando chegam nos destinatários finais.",
+      "Contratar uma equipe de hackers éticos externa que possam acessar arquivos confidenciais e com experiência em testes de segurança para avaliar proativamente a resistência dos sistemas da instituição contra ataques cibernéticos."
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Uma instituição financeira sofreu um incidente de vazamento de dados pessoais de clientes. De acordo com a LGPD (Lei nº 13.709/2018), qual é o prazo máximo para comunicação do incidente à ANPD e aos titulares afetados?",
+    "respostas": ["2 dias úteis", "5 dias úteis", "10 dias corridos", "30 dias corridos"],
+    "certa": 0
+  },
+  {
+    "pergunta": "Qual é o princípio da LGPD que determina que o tratamento de dados pessoais deve ser limitado ao mínimo necessário para atingir sua finalidade?",
+    "respostas": ["Adequação", "Necessidade", "Transparência", "Não discriminação"],
+    "certa": 1
+  },
+  {
+    "pergunta": "Em um plano de contingência (BCP/DRP) de uma instituição financeira, qual deve ser a primeira ação após a detecção de um incidente grave de segurança?",
+    "respostas": [
+      "Restaurar os backups imediatamente",
+      "Acionar o plano de continuidade e declarar o incidente",
+      "Comunicar a imprensa para transparência",
+      "Desligar todos os servidores afetados"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual das alternativas abaixo representa a melhor prática para proteção de dados sensíveis em trânsito em uma instituição financeira?",
+    "respostas": [
+      "Uso de TLS 1.2 ou superior com criptografia forte",
+      "Compactação dos arquivos antes do envio",
+      "Envio por e-mail corporativo com senha no arquivo",
+      "Uso de FTP com autenticação"
+    ],
+    "certa": 0
+  },
+  {
+    "pergunta": "Qual norma do Banco Central do Brasil (BACEN) regula a gestão de risco cibernético nas instituições financeiras?",
+    "respostas": ["Resolução 4.658/2018", "Resolução 4.893/2021", "Resolução CMN 4.557/2017", "Circular 3.909/2018"],
+    "certa": 0
+  },
+  {
+    "pergunta": "Em relação à LGPD, quem é o Encarregado pelo Tratamento de Dados Pessoais (DPO)?",
+    "respostas": [
+      "O presidente da empresa",
+      "O profissional responsável por atuar como canal de comunicação entre controlador, titulares e ANPD",
+      "O analista de TI que gerencia os bancos de dados",
+      "O jurídico da empresa"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual das alternativas abaixo NÃO é considerada um dado pessoal sensível pela LGPD?",
+    "respostas": ["Filiação sindical", "Dado genético", "Opinião política", "Endereço residencial"],
+    "certa": 3
+  },
+  {
+    "pergunta": "Qual é a principal função de um WAF (Web Application Firewall) em um ambiente financeiro?",
+    "respostas": [
+      "Proteger contra ataques DDoS",
+      "Bloquear tentativas de SQL Injection, XSS e outras ameaças na camada de aplicação",
+      "Fazer backup automático do site",
+      "Monitorar tráfego de rede"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Em um teste de intrusão (pentest), qual tipo de teste é realizado com total conhecimento da infraestrutura da empresa?",
+    "respostas": ["Black Box", "Gray Box", "White Box", "Red Team"],
+    "certa": 2
+  },
+  {
+    "pergunta": "Qual das opções representa o conceito de 'defesa em profundidade' (defense in depth)?",
+    "respostas": [
+      "Ter apenas um firewall robusto",
+      "Implementar múltiplas camadas de controles de segurança em diferentes níveis",
+      "Contratar apenas um antivírus enterprise",
+      "Treinar apenas o time de TI"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual é a principal diferença entre autenticação e autorização?",
+    "respostas": [
+      "Autenticação verifica quem você é; autorização verifica o que você pode fazer",
+      "Autorização verifica identidade; autenticação define permissões",
+      "Não há diferença prática",
+      "Autenticação é opcional, autorização é obrigatória"
+    ],
+    "certa": 0
+  },
+  {
+    "pergunta": "Qual das alternativas abaixo é um exemplo de controle compensatório?",
+    "respostas": [
+      "Firewall de última geração",
+      "Revisão manual de logs quando não há SIEM",
+      "Antivírus instalado em todos os computadores",
+      "Política de senhas fortes"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Em uma instituição financeira, qual deve ser a frequência mínima de revisão da política de segurança da informação?",
+    "respostas": ["A cada 3 anos", "Anualmente", "A cada 5 anos", "Somente quando houver incidente"],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual das opções abaixo é o melhor exemplo de engenharia social?",
+    "respostas": [
+      "Exploração de vulnerabilidade zero-day",
+      "Funcionário recebendo ligação falsa do 'suporte de TI' pedindo senha",
+      "Ataque DDoS contra o site",
+      "Malware baixado de um site infectado"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual é o nome do relatório que o DPO deve elaborar anualmente segundo a LGPD?",
+    "respostas": [
+      "Relatório de Impacto à Proteção de Dados (RIPD)",
+      "Relatório de Conformidade Anual",
+      "Relatório de Incidentes de Segurança",
+      "Relatório de Governança de Dados"
+    ],
+    "certa": 0
+  },
+  {
+    "pergunta": "Qual das alternativas abaixo é a mais recomendada para armazenamento seguro de backups em uma instituição financeira?",
+    "respostas": [
+      "Armazenar apenas no datacenter principal",
+      "Seguir a regra 3-2-1 (3 cópias, 2 mídias, 1 offsite)",
+      "Fazer backup apenas mensal",
+      "Guardar tudo em nuvem pública sem criptografia"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "O que significa o termo 'Zero Trust' na segurança da informação?",
+    "respostas": [
+      "Confiar plenamente nos funcionários",
+      "Nunca confiar, sempre verificar identidade e contexto",
+      "Eliminar todas as senhas",
+      "Desativar todos os firewalls"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual norma internacional é referência para Sistemas de Gestão de Segurança da Informação (SGSI)?",
+    "respostas": ["ISO 9001", "ISO 27001", "ISO 14001", "ISO 31000"],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual das opções abaixo é considerada a melhor prática para descarte seguro de mídias com dados sensíveis?",
+    "respostas": [
+      "Apagar os arquivos e jogar no lixo",
+      "Formatar o HD uma vez",
+      "Usar destruição física ou desmagnetização certificada",
+      "Doar para terceiros"
+    ],
+    "certa": 2
+  },
+  {
+    "pergunta": "Em caso de suspeita de comprometimento de credenciais privilegiadas, qual deve ser a primeira ação?",
+    "respostas": [
+      "Alterar todas as senhas administrativas e forçar MFA",
+      "Esperar confirmação do incidente",
+      "Desligar todos os servidores",
+      "Notificar a ANPD imediatamente"
+    ],
+    "certa": 0
+  },
+  {
+    "pergunta": "Qual é o principal objetivo do princípio da accountability na LGPD?",
+    "respostas": [
+      "Demonstrar conformidade por meio de registros e documentos",
+      "Reduzir o número de dados coletados",
+      "Eliminar o DPO",
+      "Aumentar a transparência apenas para clientes"
+    ],
+    "certa": 0
+  },
+  {
+    "pergunta": "Qual das alternativas representa um controle preventivo?",
+    "respostas": [
+      "Investigação forense após incidente",
+      "Treinamento de conscientização em segurança",
+      "Análise de logs após ataque",
+      "Restauração de backup"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual é a principal função de um SIEM em uma instituição financeira?",
+    "respostas": [
+      "Fazer backup automático",
+      "Coletar, correlacionar e analisar logs para detectar ameaças",
+      "Bloquear sites maliciosos",
+      "Criptografar dados em repouso"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual das opções abaixo é obrigatória para instituições financeiras segundo a Resolução 4.658 do BACEN?",
+    "respostas": [
+      "Contratar seguro cibernético",
+      "Implementar política de resposta a incidentes cibernéticos",
+      "Ter um site com HTTPS",
+      "Usar apenas software nacional"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "O que significa RBI na segurança da informação?",
+    "respostas": [
+      "Registro Brasileiro de Incidentes",
+      "Relatório de Backup Imediato",
+      "Resposta a Incidentes de Segurança da Informação",
+      "Rede Bancária Interna"
+    ],
+    "certa": 2
+  },
+  {
+    "pergunta": "Qual é o nome do ataque que explora a confiança entre dois sistemas (ex: spoofing de DNS)?",
+    "respostas": [
+      "Man-in-the-Middle", "Phishing", "Ransomware", "DDoS"],
+    "certa": 0
+  },
+  {
+    "pergunta": "Qual das alternativas representa o melhor exemplo de segregação de funções (SoD)?",
+    "respostas": [
+      "O mesmo analista aprova e executa uma transação",
+      "Um funcionário solicita, outro aprova e um terceiro executa",
+      "Todos do time de TI têm acesso administrativo",
+      "O gestor revisa seus próprios relatórios"
+    ],
+    "certa": 1
+  },
+  {
+    "pergunta": "Qual é a principal vantagem do uso de HSM (Hardware Security Module) em instituições financeiras?",
+    "respostas": [
+      "Armazenar chaves criptográficas de forma segura e inviolável",
+      "Aumentar a velocidade de transações",
+      "Fazer backup automático",
+      "Monitorar tráfego de rede"
+    ],
+    "certa": 0
+  },
+  {
+    "pergunta": "Segundo a LGPD, o que é anonimização de dados?",
+    "respostas": [
+      "Criptografar os dados",
+      "Tornar impossível identificar o titular usando meios razoáveis",
+      "Apagar os dados permanentemente",
+      "Compartilhar apenas com parceiros"
+    ],
+    "certa": 1
+  }
+]

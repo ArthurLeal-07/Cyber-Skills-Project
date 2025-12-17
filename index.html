@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cyber Skills </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- TELA DE INTRODUÇÃO -->
+  <div id="telaIntroducao" class="container py-5 text-center text-white">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <img src="assets/img/logotcc1.png" alt="Logo" class="mb-4" width="150">
+        <h1 class="display-4 fw-bold mb-4">Cyber Skills</h1>
+        <h2 class="display-6 mb-4">Treinamento Gamificado em Segurança da Informação e Proteção de Dados</h2>
+        
+       <div class="card bg-white text-dark shadow-lg mb-5">
+  <div class="card-body p-5">
+    <h3 class="card-title text-primary mb-4">Introdução à Segurança da Informação</h3>
+    <p class="lead text-justify">
+      A <strong>Segurança da Informação</strong> é o conjunto de práticas e medidas destinadas a proteger a confidencialidade, integridade e disponibilidade das informações (triade CIA), independentemente do formato em que se encontram — físico ou digital.
+    </p>
+    <p class="text-justify">
+      Em um mundo cada vez mais conectado, as ameaças cibernéticas representam riscos significativos para indivíduos, empresas e instituições públicas. Ataques como phishing, ransomware, engenharia social e vazamentos de dados podem causar prejuízos financeiros, reputacionais e legais graves.
+    </p>
+    <p class="text-justify">
+      No Brasil, a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD – Lei nº 13.709/2018)</strong> estabelece regras obrigatórias para o tratamento de dados pessoais, impondo responsabilidades às organizações no que diz respeito à coleta, armazenamento, uso e compartilhamento de informações. O não cumprimento pode resultar em sanções administrativas pela Autoridade Nacional de Proteção de Dados (ANPD).
+    </p>
+    <p class="text-justify">
+      Além disso, toda organização deve possuir um <strong>plano de contingência</strong> eficiente para garantir a continuidade dos negócios em caso de incidentes de segurança, bem como políticas claras de controle de acesso, criptografia, backup e conscientização dos colaboradores.
+    </p>
+    <p class="text-justify fw-bold">
+      Este treinamento gamificado foi desenvolvido para capacitar você nos principais conceitos de Segurança da Informação e Proteção de Dados, de forma interativa e prática. Ao final, você estará preparado para identificar riscos, aplicar boas práticas e contribuir para um ambiente digital mais seguro.
+    </p>
+    <hr>
+    <p class="fw-bold text-primary">
+      Durante o treinamento, você irá acumular pontos, passar por fases temáticas e realizar uma prova final com questões aleatórias. Ao ser aprovado (mínimo 70%), receberá um certificado personalizado de conclusão!
+    </p>
+  </div>
+</div>
+
+<button id="btnComecar" class="btn btn-success btn-lg px-5 py-3 fw-bold shadow">
+  <i class="fas fa-play me-2"></i> Iniciar Treinamento
+</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TELA PRINCIPAL DO JOGO (escondida no início) -->
+  <div id="telaJogo" class="container py-5" style="display: none;">
+    <div class="text-center mb-5">
+      <img src="assets/img/logotcc1.png" alt="Logo" class="mb-3" width="120">
+      <h1 class="display-5 fw-bold text-primary">Cyber Skills</h1>
+      <p class="lead">Treinamento Gamificado de Segurança da Informação e Proteção de Dados</p>
+    </div>
+
+    <div class="row mb-4">
+      <div class="col-md-4">
+        <div class="card text-center bg-primary text-white">
+          <div class="card-body">
+            <h5>Nível <span id="nivel">1</span></h5>
+            <div class="progress"><div id="barraProgresso" class="progress-bar" style="width:0%"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center bg-warning text-dark">
+          <div class="card-body"><h5>Pontos: <span id="pontos">0</span></h5></div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center bg-success text-white">
+          <div class="card-body"><h5>Fase <span id="faseAtual">1</span>/5</h5></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="conteudoFase" class="card shadow-lg">
+      <div class="card-body text-center">
+        <h2>Carregando...</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Dados para Certificado -->
+  <div class="modal fade" id="modalLogin" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content shadow-lg border-0" style="background: url('assets/img/certificado-bg.jpg') center/cover no-repeat; border-radius: 20px;">
+        <div class="modal-header bg-primary text-white border-0" style="border-top-left-radius: 20px; border-top-right-radius: 20px;">
+          <h5 class="modal-title fw-bold">Dados para o Certificado</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body bg-white bg-opacity-95 p-4" style="border-bottom-left-radius: 20px; border-bottom-right-radius: 20px;">
+          <div class="mb-4">
+            <label class="form-label fw-bold text-dark">Nome completo</label>
+            <input type="text" id="nomeCompleto" class="form-control form-control-lg shadow-sm" placeholder="Digite seu nome completo" required>
+          </div>
+          <div class="mb-4">
+            <label class="form-label fw-bold text-dark">E-mail</label>
+            <input type="email" id="emailUsuario" class="form-control form-control-lg shadow-sm" placeholder="seuemail@exemplo.com" required>
+          </div>
+          <div class="text-center">
+            <button id="btnIniciar" class="btn btn-success btn-lg px-5 fw-bold shadow">
+              Começar Treinamento
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>  
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
